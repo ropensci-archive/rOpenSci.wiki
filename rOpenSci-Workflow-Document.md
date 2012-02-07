@@ -3,23 +3,23 @@
 ## With admin privileges
 
 1. Clone to your machine
-2. Add/edit code/add man pages if required (See "Formatting/style/man pages")
-3. Commit changes (early and often with short but meaningful commit messages)
-4. Push changes
-5. Look at repo on GitHub site, and it should show your recent changes OR do an immediate pull right after a push. 
+1. Add/edit code/add man pages if required (See "Formatting/style/man pages")
+1. Commit changes (early and often with short but meaningful commit messages)
+1. Push changes
+1. Look at repo on GitHub site, and it should show your recent changes OR do an immediate pull right after a push. 
 
 
 
 ## Without admin privileges
 
 1. Fork repo (click Fork button)
-2. Once forked to your GitHub account you can copy/clone it to your machine
-3. Add/edit code/add man pages if required (See "Formatting/style/man pages")
-4. Commit changes (early and often with short but meaningful commit messages)
-5. Push changes to your fork
-6. After a significant update (say a fully working function), submit pull request to the original repo (you can add comments to your pull request if you want)
-7. Someone with admin privileges will either approve or reject (or approve parts of) your pull request
-8. Changes will be represented in the original repo
+1. Once forked to your GitHub account you can copy/clone it to your machine
+1. Add/edit code/add man pages if required (See "Formatting/style/man pages")
+1. Commit changes (early and often with short but meaningful commit messages)
+1. Push changes to your fork
+1. After a significant update (say a fully working function), submit pull request to the original repo (you can add comments to your pull request if you want)
+1. Someone with admin privileges will either approve or reject (or approve parts of) your pull request
+1. Changes will be represented in the original repo
 
 
 
@@ -28,26 +28,31 @@
 * Use the formatting and style we use on our rOpenSci pkgs (indentation, etc., following Hadley Wickham’s style guide [here](https://github.com/hadley/devtools/wiki/Style)), and put documentation above the function, where each line starts with #’
 * When a function is complete enough to add documentation pages (aka, man pages) use the pkg roxygen2 to create man documents, as follows (this will create man pages in the /man directory within your repo folder on your machine using those comments you created on the top of each function file}):
 
-        install.packages("roxygen2")
-        require(roxygen2)
-        roxygenize("/path/to/repo/on/your/machine") 
+```r
+install.packages("roxygen2")
+require(roxygen2)
+roxygenize("/path/to/repo/on/your/machine") 
+```
 
 * When starting a package/repo, write functions from the start with roxygen documentation style.  This will make code development much easier in the short and long run. Here is an example
-        
-        #' This function does something.
-        #' @import PACKAGES THIS FXN DEPENDS ON
-        #' @param value Value to be squared.
-        #' @return Squared value.
-        #' @export
-        #' @examples \dontrun{
-        #' myfunc(2)
-        #' }
-        myfunc <- 
-        function(value){
-           value^2
-        }
+```r
+#' This function does something.
+#' @import PACKAGES THIS FXN DEPENDS ON
+#' @param value Value to be squared.
+#' @return Squared value.
+#' @export
+#' @examples 
+#' myfunc(2)
+#' 
+myfunc <- function(value){
+  value^2
+}
+```
 
-
+#### A few notes
+ * Internal functions (not called by users of the packages) should omit the export command.  Instead, add @keywords internal
+ * Examples requiring internet connectivity should be wrapped in \dontrun{ }, to ensure that the package can compile and install on unconnected platforms.  
+ * This is a minimal example of documenting during the development phase.  See our [roxygen documentation](https://github.com/ropensci/rOpenSci/wiki/Documenting-with-Roxygen) guide for instructions on writing out full documentation for functions and packages.  
 
 ## Notes on collaborative code development:
 
@@ -64,3 +69,5 @@ Although we have been inconsistent in the past, name rOpenSci packages
 * in a consistent manner,
 * in all lowercase letters, and
 * make sure that the name isn't already taken (look [here](http://cran.r-project.org/web/packages/available_packages_by_name.html))
+* github repository name should match the package name
+* Consider simply placing an r before the of the data repository, e.g. rfishbase
