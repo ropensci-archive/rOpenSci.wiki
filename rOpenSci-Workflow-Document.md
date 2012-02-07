@@ -44,5 +44,5 @@ this will create man pages in the /man directory within your repo folder on your
 * GitHub help on pull requests: http://help.github.com/send-pull-requests/
 * If command line or native git app seems cumbersome, KR highly recommends gitboxapp.com (totally worth the price just for the keyboard shortcuts alone).  Similar to gitbox, there is the GitHub application for OSX (see here).
 * Communication:
-** For package specific topics, use the Issues interface for the specific package in question
-** To get an RSS feed of commits to rOpenSci packages, subscribe to the RSS feed for commits (click on the RSS button that says “News Feed” in this screenshot)
+    * For package specific topics, use the Issues interface for the specific package in question
+* To get an RSS feed of commits to rOpenSci packages, subscribe to the RSS feed for commits (click on the RSS button that says “News Feed” in this screenshot)
