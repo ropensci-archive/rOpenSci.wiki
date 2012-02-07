@@ -44,7 +44,7 @@
         #' }
         myfunc <- 
         function(value){
-           x^2
+           value^2
         }
 
 
