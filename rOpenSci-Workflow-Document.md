@@ -35,13 +35,16 @@
 * When starting a package/repo, write functions from the start with roxygen documentation style.  This will make code development much easier in the short and long run. Here is an example
         
         #' This function does something.
-        #' 
-        #' 
-        #' 
-        #' 
+        #' @import PACKAGES THIS FXN DEPENDS ON
+        #' @param value Value to be squared.
+        #' @return Squared value.
+        #' @export
+        #' @examples \dontrun{
+        #' myfunc(2)
+        #' }
         myfunc <- 
-        function(x){
-           x*x
+        function(value){
+           x^2
         }
 
 
