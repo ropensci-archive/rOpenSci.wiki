@@ -3,17 +3,18 @@
 ## With admin privileges
 
 1. Clone to your machine
-2. Add/edit code/add man pages if required ***
+2. Add/edit code/add man pages if required (See "Formatting/style/man pages")
 3. Commit changes (early and often with short but meaningful commit messages)
 4. Push changes
 5. Look at repo on GitHub site, and it should show your recent changes OR do an immediate pull right after a push. 
+
 
 
 ## Without admin privileges
 
 1. Fork repo (click Fork button)
 2. Once forked to your GitHub account you can copy/clone it to your machine
-3. Add/edit code/add man pages if required ***
+3. Add/edit code/add man pages if required (See "Formatting/style/man pages")
 4. Commit changes (early and often with short but meaningful commit messages)
 5. Push changes to your fork
 6. After a significant update (say a fully working function), submit pull request to the original repo (you can add comments to your pull request if you want)
@@ -21,7 +22,8 @@
 8. Changes will be represented in the original repo
 
 
-### *** Formatting/style/man pages
+
+### Formatting/style/man pages
 
 * Use the formatting and style we use on our rOpenSci pkgs (indentation, etc., following Hadley Wickham’s style guide here), and put documentation above the function, where each line starts with #’
 * When a function is complete enough to add documentation pages (aka, man pages) use the pkg roxygen2 to create man documents, as follows:
@@ -30,6 +32,7 @@
         roxygenize("/path/to/repo/on/your/machine") 
 this will create man pages in the /man directory within your repo folder on your machine using those comments you created on the top of each function file}
 * When starting a package/repo, write functions from the start with roxygen documentation style.  This will make code development much easier in the short and long run. 
+
 
 
 
