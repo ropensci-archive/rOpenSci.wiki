@@ -43,5 +43,5 @@
 * GitHub help on pull requests: http://help.github.com/send-pull-requests/
 * If command line or native git app seems cumbersome, KR highly recommends [GitBoxApp](http://gitboxapp.com/) (totally worth the price just for the keyboard shortcuts alone).  Similar to gitbox, there is the GitHub application for OSX (see [here](http://mac.github.com/)).
 * Communication:
-    * For package specific topics, use the Issues interface for the specific package in question
+    * For package specific topics, use the __Issues__ interface for the specific package in question
     * To get an RSS feed of commits to rOpenSci packages, subscribe to the RSS feed for commits (click on the RSS button that says “News Feed” in [this screenshot](http://f.cl.ly/items/3D3e1F1T21231a1o1t1w/Screen%20Shot%202012-02-06%20at%208.01.41%20AM.png))
