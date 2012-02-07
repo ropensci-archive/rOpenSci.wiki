@@ -57,3 +57,10 @@
 * Communication:
     * For package specific topics, use the __Issues__ interface for the specific package in question
     * To get an RSS feed of commits to rOpenSci packages, subscribe to the RSS feed for commits (click on the RSS button that says “News Feed” in [this screenshot](http://f.cl.ly/items/3D3e1F1T21231a1o1t1w/Screen%20Shot%202012-02-06%20at%208.01.41%20AM.png))
+
+## Naming rOpenSci Packages
+Although we have been inconsistent in the past, name rOpenSci packages 
+
+* in a consistent manner,
+* in all lowercase letters, and
+* make sure that the name isn't already taken (look [here](http://cran.r-project.org/web/packages/available_packages_by_name.html))
