@@ -54,6 +54,20 @@ myfunc <- function(value){
  * Examples requiring internet connectivity should be wrapped in \dontrun{ }, to ensure that the package can compile and install on unconnected platforms.  
  * This is a minimal example of documenting during the development phase.  See our [roxygen documentation](https://github.com/ropensci/rOpenSci/wiki/Documenting-with-Roxygen) guide for instructions on writing out full documentation for functions and packages.  
 
+## Using devtools
+Install the devtools package, `install.packages("devtools")` to have access to some very useful development functions.  
+* Generate documentation files from the inline roxygen documentation using 
+```r
+document("/path/to/package/source")
+```
+* Run standard checks on the R package, including testing the code listed in the @examples documentation, with the check function.  (This will also generate the documentation above.  
+
+```r
+check("/path/to/package/source")
+```
+
+Load all available functions (internal and external) without having to source individual R files using `load_all`, install a packages with `install` and submit a finished or updated package to CRAN with `release`.  More information about the `devtools` package & on good development practices is available in [its wiki](https://github.com/hadley/devtools/wiki).  
+
 ## Notes on collaborative code development:
 
 * When you have admin privileges, sometimes you may push commits up and someone else has already pushed new commits up to the same repo that are newer than the version of the repo you started editing. To avoid this, make sure to sync  your local version on your machine (by pulling for example) prior to pushing your own commits.
