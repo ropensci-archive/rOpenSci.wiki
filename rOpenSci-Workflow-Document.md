@@ -9,35 +9,34 @@
 5. Look at repo on GitHub site, and it should show your recent changes OR do an immediate pull right after a push. 
 
 
-
 ## Without admin privileges
 
-    Fork repo (click Fork button)
-    Once forked to your GitHub account you can copy/clone it to your machine
-    Add/edit code/add man pages if required ***
-    Commit changes (early and often with short but meaningful commit messages)
-    Push changes to your fork
-    After a significant update (say a fully working function), submit pull request to the original repo (you can add comments to your pull request if you want)
-    Someone with admin privileges will either approve or reject (or approve parts of) your pull request
-    Changes will be represented in the original repo
-
+1. Fork repo (click Fork button)
+2. Once forked to your GitHub account you can copy/clone it to your machine
+3. Add/edit code/add man pages if required ***
+4. Commit changes (early and often with short but meaningful commit messages)
+5. Push changes to your fork
+6. After a significant update (say a fully working function), submit pull request to the original repo (you can add comments to your pull request if you want)
+7. Someone with admin privileges will either approve or reject (or approve parts of) your pull request
+8. Changes will be represented in the original repo
 
 
 *** Formatting/style/man pages:
-    Use the formatting and style we use on our rOpenSci pkgs (indentation, etc., following Hadley Wickham’s style guide here), and put documentation above the function, where each line starts with #’
-    When a function is complete enough to add documentation pages (aka, man pages) use the pkg roxygen2 to create man documents, as follows:
+* Use the formatting and style we use on our rOpenSci pkgs (indentation, etc., following Hadley Wickham’s style guide here), and put documentation above the function, where each line starts with #’
+* When a function is complete enough to add documentation pages (aka, man pages) use the pkg roxygen2 to create man documents, as follows:
         install.packages("roxygen2")
         require(roxygen2)
-        roxygenize("/path/to/repo/on/your/machine") {this will create man pages in the /man directory within your repo folder on your machine using those comments you created on the top of each function file}
-    When starting a package/repo, write functions from the start with roxygen documentation style.  This will make code development much easier in the short and long run. 
+        roxygenize("/path/to/repo/on/your/machine") 
+this will create man pages in the /man directory within your repo folder on your machine using those comments you created on the top of each function file}
+* When starting a package/repo, write functions from the start with roxygen documentation style.  This will make code development much easier in the short and long run. 
 
 
 
 ## Notes on collaborative code development:
 
-    When you have admin privileges, sometimes you may push commits up and someone else has already pushed new commits up to the same repo that are newer than the version of the repo you started editing. To avoid this, make sure to sync  your local version on your machine (by pulling for example) prior to pushing your own commits.
-    GitHub help on pull requests: http://help.github.com/send-pull-requests/
-    If command line or native git app seems cumbersome, KR highly recommends gitboxapp.com (totally worth the price just for the keyboard shortcuts alone).  Similar to gitbox, there is the GitHub application for OSX (see here).
-    Communication:
-        For package specific topics, use the Issues interface for the specific package in question
-        To get an RSS feed of commits to rOpenSci packages, subscribe to the RSS feed for commits (click on the RSS button that says “News Feed” in this screenshot)
+* When you have admin privileges, sometimes you may push commits up and someone else has already pushed new commits up to the same repo that are newer than the version of the repo you started editing. To avoid this, make sure to sync  your local version on your machine (by pulling for example) prior to pushing your own commits.
+* GitHub help on pull requests: http://help.github.com/send-pull-requests/
+* If command line or native git app seems cumbersome, KR highly recommends gitboxapp.com (totally worth the price just for the keyboard shortcuts alone).  Similar to gitbox, there is the GitHub application for OSX (see here).
+* Communication:
+** For package specific topics, use the Issues interface for the specific package in question
+** To get an RSS feed of commits to rOpenSci packages, subscribe to the RSS feed for commits (click on the RSS button that says “News Feed” in this screenshot)
