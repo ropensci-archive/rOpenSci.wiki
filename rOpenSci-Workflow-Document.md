@@ -21,7 +21,8 @@
 8. Changes will be represented in the original repo
 
 
-*** Formatting/style/man pages:
+*** Formatting/style/man pages
+
 * Use the formatting and style we use on our rOpenSci pkgs (indentation, etc., following Hadley Wickham’s style guide here), and put documentation above the function, where each line starts with #’
 * When a function is complete enough to add documentation pages (aka, man pages) use the pkg roxygen2 to create man documents, as follows:
         install.packages("roxygen2")
