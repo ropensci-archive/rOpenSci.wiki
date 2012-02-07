@@ -26,13 +26,12 @@
 ## Formatting/style/man pages
 
 * Use the formatting and style we use on our rOpenSci pkgs (indentation, etc., following Hadley Wickham’s style guide [here](https://github.com/hadley/devtools/wiki/Style)), and put documentation above the function, where each line starts with #’
-* When a function is complete enough to add documentation pages (aka, man pages) use the pkg roxygen2 to create man documents, as follows:
+* When a function is complete enough to add documentation pages (aka, man pages) use the pkg roxygen2 to create man documents, as follows (this will create man pages in the /man directory within your repo folder on your machine using those comments you created on the top of each function file}):
 
         install.packages("roxygen2")
         require(roxygen2)
         roxygenize("/path/to/repo/on/your/machine") 
 
-this will create man pages in the /man directory within your repo folder on your machine using those comments you created on the top of each function file}
 * When starting a package/repo, write functions from the start with roxygen documentation style.  This will make code development much easier in the short and long run. 
 
 
@@ -42,7 +41,7 @@ this will create man pages in the /man directory within your repo folder on your
 
 * When you have admin privileges, sometimes you may push commits up and someone else has already pushed new commits up to the same repo that are newer than the version of the repo you started editing. To avoid this, make sure to sync  your local version on your machine (by pulling for example) prior to pushing your own commits.
 * GitHub help on pull requests: http://help.github.com/send-pull-requests/
-* If command line or native git app seems cumbersome, KR highly recommends gitboxapp.com (totally worth the price just for the keyboard shortcuts alone).  Similar to gitbox, there is the GitHub application for OSX (see here).
+* If command line or native git app seems cumbersome, KR highly recommends [GitBoxApp](http://gitboxapp.com/) (totally worth the price just for the keyboard shortcuts alone).  Similar to gitbox, there is the GitHub application for OSX (see [here](http://mac.github.com/)).
 * Communication:
     * For package specific topics, use the Issues interface for the specific package in question
     * To get an RSS feed of commits to rOpenSci packages, subscribe to the RSS feed for commits (click on the RSS button that says “News Feed” in [this screenshot](http://f.cl.ly/items/3D3e1F1T21231a1o1t1w/Screen%20Shot%202012-02-06%20at%208.01.41%20AM.png))
