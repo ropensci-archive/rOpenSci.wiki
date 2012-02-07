@@ -2,11 +2,11 @@
 
 ## With admin privileges
 
-* Clone to your machine
-* Add/edit code/add man pages if required ***
-* Commit changes (early and often with short but meaningful commit messages)
-* Push changes
-* Look at repo on GitHub site, and it should show your recent changes OR do an immediate pull right after a push. 
+1. Clone to your machine
+2. Add/edit code/add man pages if required ***
+3. Commit changes (early and often with short but meaningful commit messages)
+4. Push changes
+5. Look at repo on GitHub site, and it should show your recent changes OR do an immediate pull right after a push. 
 
 
 
