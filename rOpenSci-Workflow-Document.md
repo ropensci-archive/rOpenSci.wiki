@@ -27,9 +27,11 @@
 
 * Use the formatting and style we use on our rOpenSci pkgs (indentation, etc., following Hadley Wickham’s style guide here), and put documentation above the function, where each line starts with #’
 * When a function is complete enough to add documentation pages (aka, man pages) use the pkg roxygen2 to create man documents, as follows:
+
         install.packages("roxygen2")
         require(roxygen2)
         roxygenize("/path/to/repo/on/your/machine") 
+
 this will create man pages in the /man directory within your repo folder on your machine using those comments you created on the top of each function file}
 * When starting a package/repo, write functions from the start with roxygen documentation style.  This will make code development much easier in the short and long run. 
 
