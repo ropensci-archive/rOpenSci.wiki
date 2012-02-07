@@ -1,4 +1,4 @@
 Welcome to the rOpenSci wiki!
 
-# Pages
+## Pages
 * rOpenSci Workflow document
