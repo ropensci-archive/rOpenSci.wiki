@@ -2,4 +2,4 @@
 
 * Orcid API
     * Still only have a [mock API](https://github.com/ORCID).  Should be able to implement this API in R using RCurl; need to specify header. [Other link](http://linkeddatabook.com/editions/1.0/).
-
+* 
