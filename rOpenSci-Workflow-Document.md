@@ -35,6 +35,7 @@ roxygenize("/path/to/repo/on/your/machine")
 ```
 
 * When starting a package/repo, write functions from the start with roxygen documentation style.  This will make code development much easier in the short and long run. Here is an example
+
 ```r
 #' This function does something.
 #' @import PACKAGES THIS FXN DEPENDS ON
