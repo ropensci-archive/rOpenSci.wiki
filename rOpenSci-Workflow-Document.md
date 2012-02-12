@@ -1,6 +1,8 @@
 # Workflow for rOpenSci Code Development
 
-## With admin privileges
+## Joining a particular project
+Each project corresponds to a unique R package, and appears as a separate repository on github.  There are two ways to join a specific project.  See [ropensci's github page](https://github.com/ropensci) for a list of all current projects.  
+###  With admin privileges
 
 1. Clone to your machine
 1. Add/edit code/add man pages if required (See "Formatting/style/man pages")
@@ -8,9 +10,7 @@
 1. Push changes
 1. Look at repo on GitHub site, and it should show your recent changes OR do an immediate pull right after a push. 
 
-
-
-## Without admin privileges
+### Without admin privileges
 
 1. Fork repo (click Fork button)
 1. Once forked to your GitHub account you can copy/clone it to your machine
