@@ -1,3 +1,6 @@
+# What is an [API key](http://en.wikipedia.org/wiki/Application_programming_interface)? It is a alphanumeric string that authenticates the user hitting the API endpoint. Some API's require this - some don't. Some of the API's we hook to only require one after a certain number of API calls - pleas see the respective API documentation for more information. 
+
+# 
 package	  | API_service | needAPI_key? | Description
 -------   | ----------- | ------------ | ------------
 treebase  |	TreeBASE | No | An R interface to the treeBASE API
