@@ -1,6 +1,6 @@
-# What is an [API key](http://en.wikipedia.org/wiki/Application_programming_interface)? It is a alphanumeric string that authenticates the user hitting the API endpoint. Some API's require this - some don't. Some of the API's we hook to only require one after a certain number of API calls - pleas see the respective API documentation for more information. 
+What is an [API key](http://en.wikipedia.org/wiki/Application_programming_interface)? It is a alphanumeric string that authenticates the user hitting the API endpoint. Some API's require this - some don't. Some of the API's we hook to only require one after a certain number of API calls - pleas see the respective API documentation for more information. In all of our packages you can enter your API key when you call the function, but to make things less painful, you can put your API keys in your .Rprofile file which allows you to run a function that requires the key without entering the key. See [here](http://ropensci.org/installation/) for how to do that. 
 
-# 
+
 package	  | API_service | needAPI_key? | Description
 -------   | ----------- | ------------ | ------------
 treebase  |	TreeBASE | No | An R interface to the treeBASE API
