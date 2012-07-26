@@ -12,12 +12,24 @@
     * add to raltmet?
 * [Nature Publishing Group metadata API](http://developers.nature.com/page)
     * They obviously do not serve full content of their papers, so just metadata. Thus, not really worth a separate package for their API, but then where would it go?
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
+* [Opentree of Life API](http://opentree.wikispaces.com/)
+    * Contact - Karen Cranston at NESCENT
+* [CKAN API repo](http://wiki.ckan.org/API#API_Reference_Documentation)
+    * [other link](http://docs.ckan.org/en/latest/api-tutorial.html)
+* [Slideshare API](http://www.slideshare.net/developers/documentation)
+    * add to raltmet?
+* [Phylopic API](http://phylopic.org/)
+    * [API site](http://phylopic.org/api/) (not published yet)
+    * Idea is to allow users to get these images to use in plotting phylogenies.  Although, I do remember having problems adding images to phylogenies, but maybe that was including ggplot2 plots in phylogenies, anyway...
+* [Pangaea API](http://www.pangaea.de/)
+    * [API docs](http://wiki.pangaea.de/wiki/OAI-PMH)
+* [Bibsoup API](http://bibsoup.net/)
+    * [API docs](http://bibserver.org/docs/get-records-out-of-bibserver/)
+    * An example query:
+
+    require(RCurl); require(RJSONIO)
+    fromJSON("http://bibsoup.net/query?q=collection:pitman&from=0&size=200")
+
 
 ***
 
