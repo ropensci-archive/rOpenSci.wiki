@@ -26,9 +26,10 @@
 * [Bibsoup API](http://bibsoup.net/)
     * [API docs](http://bibserver.org/docs/get-records-out-of-bibserver/)
     * An example query:
-
+    ```r
     require(RCurl); require(RJSONIO)
     fromJSON("http://bibsoup.net/query?q=collection:pitman&from=0&size=200")
+    ```
 
 
 ***
