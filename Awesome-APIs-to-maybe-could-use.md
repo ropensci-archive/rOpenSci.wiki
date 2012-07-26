@@ -30,9 +30,11 @@
     require(RCurl); require(RJSONIO)
     fromJSON("http://bibsoup.net/query?q=collection:pitman&from=0&size=200")
     ```
+* [PMC journals API]()
+    * [OAI docs](http://www.ncbi.nlm.nih.gov/pmc/tools/oai/)
 
 
 ***
 
-## Other APIs
-* something here
+## Have ideas for other APIs that should go on our list? 
+* Edit this wiki or shoot us an email at info@ropensci.org
