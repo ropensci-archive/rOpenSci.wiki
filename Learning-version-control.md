@@ -10,3 +10,8 @@ Here are few tutorials on learning Git and Github:
 * Github Help
     * [From GitHub](https://help.github.com/)
     * [Another one from GitHub](http://learn.github.com/p/intro.html)
+
+* Graphical user interfaces to git (when you just can't do the command line)
+    * [Github for Mac, by Github](http://mac.github.com/)
+    * [Github for Mac, by Github](http://windows.github.com/)
+    * [Gitbox](http://www.gitboxapp.com/)
