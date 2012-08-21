@@ -33,6 +33,9 @@
 * [PMC journals API]()
     * [OAI docs](http://www.ncbi.nlm.nih.gov/pmc/tools/oai/)
 
+* [App.net API](join.app.net) - the *new* Twitter
+    * [API code](https://github.com/appdotnet/api-spec)
+    * [API docs wiki](https://github.com/appdotnet/api-spec/wiki/api-spec-wiki)
 
 ***
 
