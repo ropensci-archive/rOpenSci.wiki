@@ -37,6 +37,11 @@
     * [API code](https://github.com/appdotnet/api-spec)
     * [API docs wiki](https://github.com/appdotnet/api-spec/wiki/api-spec-wiki)
 
+* [Geekli.st API](http://geekli.st/) - the *new* Twitter
+    * [API code](http://hackers.geekli.st/)
+    * [API sandbox](http://sandbox.geekli.st/)
+    * [API application](http://sandbox.geekli.st/applications)
+
 ***
 
 ## Have ideas for other APIs that should go on our list? 
