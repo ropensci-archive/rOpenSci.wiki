@@ -1,5 +1,3 @@
-***
-
 ## APIs that look cool, maybe we should use them
 
 * [Geolocation API](http://ip-api.com/docs/home)
@@ -52,6 +50,9 @@
     * [API code](http://hackers.geekli.st/)
     * [API sandbox](http://sandbox.geekli.st/)
     * [API application](http://sandbox.geekli.st/applications)
+
+* [Databib](http://databib.org/index.php) - "collaborative, annotated bibliography of primary research data repositories"
+    * They don't really have an API per se, but they support Open Search, which maybe we could use to pull in data.
 
 ***
 
