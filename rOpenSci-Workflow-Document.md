@@ -86,3 +86,21 @@ Although we have been inconsistent in the past, name rOpenSci packages
 * make sure that the name isn't already taken (look [here](http://cran.r-project.org/web/packages/available_packages_by_name.html))
 * github repository name should match the package name
 * Consider simply placing an r before the of the data repository, e.g. rfishbase
+
+
+## Package and function layout
+
+All packages must meet the standard R package layout with a valid DESCRIPTION file and R functions in R/, etc, as specified by the ["Writing Extensions" Manual](http://cran.r-project.org/doc/manuals/R-exts.html).  In addition to these guidelines, we follow a few optional conventions and styles:
+
+* **One-file/one function rule** Any user-level function (functions exported to the NAMESPACE) should appear in its own file in `R/` directory and the filename should match the function name.  
+* Functions designed for internal use of a single user-level function should appear in the same file below the exported function.  
+* functions should be named in all lower-case, separated by underscores, following the Style Guide recommendations linked above.  
+* All functions (or at least generic-named functions) should be prefixed with a two-letter abbreviation indicating the package name to prevent namespace collisions.  
+
+#### Examples and tutorials
+* `inst/doc` should be used for formal documentation (manuscripts, vignettes, major tutorials).  All of these should be written in `.Rmd` format.  
+* `inst/examples` should be used for all other examples, in typically in `Rmd` format as well.
+* `inst/tests` should be used for actual `test_that` `.R` files, which can be called from a single script in the root `tests/` directory.  
+
+
+## Error handling
