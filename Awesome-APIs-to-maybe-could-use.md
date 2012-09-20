@@ -1,4 +1,3 @@
-
 * [Geolocation API](http://ip-api.com/docs/home)
     * Could get location information if we pull down IP addresses for some reason. 
 
@@ -52,6 +51,9 @@
 
 * [Databib](http://databib.org/index.php) - "collaborative, annotated bibliography of primary research data repositories"
     * They don't really have an API per se, but they support Open Search, which maybe we could use to pull in data.
+
+* [NBN Gateway - in the UK](http://data.nbn.org.uk/)
+    * [NBN web services](http://data.nbn.org.uk/Documentation/Web_Services/)
 
 ***
 
