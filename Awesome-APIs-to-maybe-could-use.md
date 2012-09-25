@@ -52,8 +52,16 @@
 * [Databib](http://databib.org/index.php) - "collaborative, annotated bibliography of primary research data repositories"
     * They don't really have an API per se, but they support Open Search, which maybe we could use to pull in data.
 
+### From the UK
 * [NBN Gateway - in the UK](http://data.nbn.org.uk/)
     * [NBN web services](http://data.nbn.org.uk/Documentation/Web_Services/)
+    * Some of their data is in GBIF.  Just emailed (25-Sep-12) to find out how much, and if it's worth it to write another R pkg for NBN. 
+
+* [MarLIN - the Marine Life Information Network](http://www.marlin.ac.uk/)
+    * [BIOTIC traits database](http://www.marlin.ac.uk/biotic/)
+        * emailed asking about an API on 25-Sep-12
+    * [Seabed Indicator Species Database](http://www.marlin.ac.uk/indicatorspp/Indicator_search.php)
+        * doesn't appear to have any web services
 
 ***
 
