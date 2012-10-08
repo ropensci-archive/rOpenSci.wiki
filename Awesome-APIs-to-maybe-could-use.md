@@ -54,6 +54,7 @@
 
 * [Microsoft Academic Research API](http://academic.research.microsoft.com/)
     * [API docs](http://academic.research.microsoft.com/about/Microsoft%20Academic%20Search%20API%20User%20Manual.pdf)
+    * Suggested by Martin Fenner
 
 ### From the UK
 * [NBN Gateway - in the UK](http://data.nbn.org.uk/)
