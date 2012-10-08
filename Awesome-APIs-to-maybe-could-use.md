@@ -52,6 +52,9 @@
 * [Databib](http://databib.org/index.php) - "collaborative, annotated bibliography of primary research data repositories"
     * They don't really have an API per se, but they support Open Search, which maybe we could use to pull in data.
 
+* [Microsoft Academic Research API](http://academic.research.microsoft.com/)
+    * [API docs](http://academic.research.microsoft.com/about/Microsoft%20Academic%20Search%20API%20User%20Manual.pdf)
+
 ### From the UK
 * [NBN Gateway - in the UK](http://data.nbn.org.uk/)
     * [NBN web services](http://data.nbn.org.uk/Documentation/Web_Services/)
