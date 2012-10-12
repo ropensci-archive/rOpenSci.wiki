@@ -56,6 +56,10 @@
     * [API docs](http://academic.research.microsoft.com/about/Microsoft%20Academic%20Search%20API%20User%20Manual.pdf)
     * Suggested by Martin Fenner
 
+* [CrossRef Metadata API](http://search.labs.crossref.org/)
+    * [API docs](http://search.labs.crossref.org/help/api)
+    * I (Scott) will add this to the rmetadata package
+
 ### From the UK
 * [NBN Gateway - in the UK](http://data.nbn.org.uk/)
     * [NBN web services](http://data.nbn.org.uk/Documentation/Web_Services/)
