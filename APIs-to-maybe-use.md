@@ -63,6 +63,9 @@
 * [Sherpa API for looking up publisher copyright policies & self-archiving](http://www.sherpa.ac.uk/romeo/api.html)
     * Could be useful, except their API is pretty bad. E.g. no way to do paging, returns 50 results, then you just have to modify your query to get others.
 
+* [Worldcat API, look up similar ISSN's, maybe useful?](http://xissn.worldcat.org/xissnadmin/doc/api.htm)
+    * could be interesting.
+
 ### From the UK
 * [NBN Gateway - in the UK](http://data.nbn.org.uk/)
     * [NBN web services](http://data.nbn.org.uk/Documentation/Web_Services/)
