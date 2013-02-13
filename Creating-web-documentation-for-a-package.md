@@ -65,7 +65,7 @@ roxygenize("/pathto/mypackage_sd")
 
 2. Build staticsdocs html pages
 
-### staticdocs and parser packages are easy to get, but highlight has been orphaned. Get it at R-Forge [here](http://r-forge.r-project.org/scm/?group_id=384)
+staticdocs and parser packages are easy to get, but highlight has been orphaned. Get it at R-Forge [here](http://r-forge.r-project.org/scm/?group_id=384)
 
 ```r
 library(staticdocs)
