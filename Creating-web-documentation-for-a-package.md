@@ -37,7 +37,7 @@ This should push the documentation as web pages. Now visiting [ropensci.github.c
 
 1. Remove `dontrun` text in all functions to be able to run staticdocs
 
-### The function nodontrun removes the `dontrun` text. Don't worry about the warnings.
+The function nodontrun removes the `dontrun` text. Don't worry about the warnings.
 
 ```r
 nodontrun <- function(path) {
@@ -55,7 +55,7 @@ nodontrun <- function(path) {
 }
 ```
 
-### Remove `dontrun` text, then run roxygenize to recreate `.Rd` files. `nodontrun` replaces the .r files with new ones without the dontrun\{} text so that staticdocs will work
+Remove `dontrun` text, then run roxygenize to recreate `.Rd` files. `nodontrun` replaces the .r files with new ones without the dontrun\{} text so that staticdocs will work
 
 ```r
 library(plyr); library(roxygen2)
