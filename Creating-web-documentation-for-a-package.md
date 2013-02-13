@@ -1,4 +1,4 @@
-# Creating html documentation for a package
+## Creating html documentation for a package
 
 Although documentation for any package will be available from the R console, we should also strive to provide web based documetation linked from any package's page on ropensci.org. Here's how to do it:
 
@@ -33,7 +33,7 @@ This should push the documentation as web pages. Now visiting [ropensci.github.c
 
 
 
-# Alternative route, including protocol for doing new ropensci landing pages [like this](http://ropensci.github.com/rAltmetric/)
+## Alternative route, including protocol for doing new ropensci landing pages [like this](http://ropensci.github.com/rAltmetric/)
 
 1. Remove `dontrun` text in all functions to be able to run staticdocs
 
