@@ -35,7 +35,7 @@ This should push the documentation as web pages. Now visiting [ropensci.github.c
 
 ## Alternative route, including protocol for doing new ropensci landing pages [like this](http://ropensci.github.com/rAltmetric/)
 
-1. Remove `dontrun` text in all functions to be able to run staticdocs
++ Remove `dontrun` text in all functions to be able to run staticdocs
 
 The function nodontrun removes the `dontrun` text. Don't worry about the warnings.
 
@@ -63,7 +63,7 @@ nodontrun("/pathto/mypackage") # will create a new folder with dontrun removed
 roxygenize("/pathto/mypackage_sd")
 ```
 
-2. Build staticsdocs html pages
++ Build staticsdocs html pages
 
 staticdocs and parser packages are easy to get, but highlight has been orphaned. Get it at R-Forge [here](http://r-forge.r-project.org/scm/?group_id=384)
 
@@ -75,13 +75,13 @@ build_package(package="/pathto/mypackage_sd", base_path="/pathto/mypackage_sd/st
     examples=T)
 ```
 
-3. In your main package folder (e.g., "/pathto/mypackage"), make and switch to `gh-pages` branch.
++ In your main package folder (e.g., "/pathto/mypackage"), make and switch to `gh-pages` branch.
 
-4. Download template landing page for the `gh-pages` page from github
++ Download template landing page for the `gh-pages` page from github
 `https://github.com/ropensci/taxize_/archive/gh-pages.zip`
 
-5. Edit [the main index.html](https://github.com/ropensci/taxize_/blob/gh-pages/index.html) page for the landing page for your staticdocs page, by adding examples, etc. You can make the examples in a .Rmd file [like this one](https://github.com/SChamberlain/work/blob/master/taxize_staticdocs.Rmd), then convert to html. You can then add these examples into replace the ones in the index.html file.
++ Edit [the main index.html](https://github.com/ropensci/taxize_/blob/gh-pages/index.html) page for the landing page for your staticdocs page, by adding examples, etc. You can make the examples in a .Rmd file [like this one](https://github.com/SChamberlain/work/blob/master/taxize_staticdocs.Rmd), then convert to html. You can then add these examples into replace the ones in the index.html file.
 
-6. Include the staticdocs folder from "/pathto/mypackage_sd" in your main package folder on the `gh-pages` branch, and change folder name to `help`. Edit the index.html file in the help file at will. 
++ Include the staticdocs folder from "/pathto/mypackage_sd" in your main package folder on the `gh-pages` branch, and change folder name to `help`. Edit the index.html file in the help file at will. 
 
-7. Push `gh-pages` branch to github.
++ Push `gh-pages` branch to github.
