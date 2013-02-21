@@ -37,8 +37,6 @@
     require(RCurl); require(RJSONIO)
     fromJSON("http://bibsoup.net/query?q=collection:pitman&from=0&size=200")
     ```
-* [PMC journals API](http://www.ncbi.nlm.nih.gov/pmc/)
-    * [OAI docs](http://www.ncbi.nlm.nih.gov/pmc/tools/oai/)
 
 * [App.net API](http://app.net/) - the *new* Twitter
     * [API code](https://github.com/appdotnet/api-spec)
