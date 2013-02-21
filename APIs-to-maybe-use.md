@@ -9,7 +9,6 @@
     * Perhaps add pdf-extract functionality to one of our packages, which allows someone to upload a pdf, extract the references, then retrieve the references in XML format. There is a version that runs locally on your machine, but written in Ruby and no good way to use Ruby from R - [see here](https://github.com/CrossRef/pdfextract).
 
 * [G+ API](https://developers.google.com/+/api/latest/activities/search)
-    * add to raltmet?
 
 * [Nature Publishing Group metadata API](http://developers.nature.com/page)
     * They obviously do not serve full content of their papers, so just metadata. Thus, not really worth a separate package for their API, but then where would it go?
@@ -21,7 +20,6 @@
     * [other link](http://docs.ckan.org/en/latest/api-tutorial.html)
 
 * [Slideshare API](http://www.slideshare.net/developers/documentation)
-    * add to raltmet?
 
 * [Phylopic API](http://phylopic.org/)
     * [API site](http://phylopic.org/api/) (not published yet)
@@ -38,7 +36,7 @@
     fromJSON("http://bibsoup.net/query?q=collection:pitman&from=0&size=200")
     ```
 
-* [App.net API](http://app.net/) - the *new* Twitter
+* [App.net API](http://app.net/)
     * [API code](https://github.com/appdotnet/api-spec)
     * [API docs wiki](https://github.com/appdotnet/api-spec/wiki/api-spec-wiki)
 
@@ -62,12 +60,11 @@
     * Could be useful, except their API is pretty bad. E.g. no way to do paging, returns 50 results, then you just have to modify your query to get others.
 
 * [Worldcat API, look up similar ISSN's, maybe useful?](http://xissn.worldcat.org/xissnadmin/doc/api.htm)
-    * could be interesting.
 
 ### From the UK
 * [NBN Gateway - in the UK](http://data.nbn.org.uk/)
     * [NBN web services](http://data.nbn.org.uk/Documentation/Web_Services/)
-    * Some of their data is in GBIF.  Just emailed (25-Sep-12) to find out how much, and if it's worth it to write another R pkg for NBN. 
+    * Pain in the ass as they use SOAP - argggggghhh. 
 
 * [MarLIN - the Marine Life Information Network](http://www.marlin.ac.uk/)
     * [BIOTIC traits database](http://www.marlin.ac.uk/biotic/)
