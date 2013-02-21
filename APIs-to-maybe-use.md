@@ -50,11 +50,6 @@
 
 * [Microsoft Academic Research API](http://academic.research.microsoft.com/)
     * [API docs](http://academic.research.microsoft.com/about/Microsoft%20Academic%20Search%20API%20User%20Manual.pdf)
-    * Suggested by Martin Fenner
-
-* [CrossRef Metadata API](http://search.labs.crossref.org/)
-    * [API docs](http://search.labs.crossref.org/help/api)
-    * I (Scott) will add this to the rmetadata package
 
 * [Sherpa API for looking up publisher copyright policies & self-archiving](http://www.sherpa.ac.uk/romeo/api.html)
     * Could be useful, except their API is pretty bad. E.g. no way to do paging, returns 50 results, then you just have to modify your query to get others.
