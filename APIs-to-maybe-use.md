@@ -67,6 +67,11 @@
     * [Seabed Indicator Species Database](http://www.marlin.ac.uk/indicatorspp/Indicator_search.php)
         * doesn't appear to have any web services
 
+### From Australia
+* [Atlas of Living Australia](http://www.ala.org.au/about-the-atlas/downloadable-tools/web-services/#Taxon)
+    * Nice API for the atlas project, though they are a GBIF node, so perhaps redundant data
+    * could incorporate API into [rgbif](https://github.com/ropensci/rgbif)
+
 ***
 
 ## Have ideas for other APIs that should go on our list? 
