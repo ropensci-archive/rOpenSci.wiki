@@ -68,7 +68,7 @@
         * doesn't appear to have any web services
 
 ### From Australia
-* [Atlas of Living Australia](http://www.ala.org.au/about-the-atlas/downloadable-tools/web-services/#Taxon)
+* [Atlas of Living Australia](http://www.ala.org.au/about-the-atlas/downloadable-tools/web-services/)
     * Nice API for the atlas project, though they are a GBIF node, so perhaps redundant data
     * could incorporate API into [rgbif](https://github.com/ropensci/rgbif)
 
