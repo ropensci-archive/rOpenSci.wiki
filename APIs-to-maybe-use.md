@@ -56,6 +56,10 @@
 
 * [Worldcat API, look up similar ISSN's, maybe useful?](http://xissn.worldcat.org/xissnadmin/doc/api.htm)
 
+* [ZooBank API](http://zoobank.org/)
+    * [API docs](http://zoobank.org/Api)
+    * [e.g., query: http://zoobank.org/NomenclaturalActs.json/Boa_constrictor](http://zoobank.org/NomenclaturalActs.json/Boa_constrictor)
+
 ### From the UK
 * [NBN Gateway - in the UK](http://data.nbn.org.uk/)
     * [NBN web services](http://data.nbn.org.uk/Documentation/Web_Services/)
