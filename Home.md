@@ -11,3 +11,4 @@ Welcome to the rOpenSci wiki!
 * [Some tips on working with big data](https://github.com/ropensci/rOpenSci/wiki/Some-tips-on-working-with-big-data)
 * [APIs to maybe use](https://github.com/ropensci/rOpenSci/wiki/APIs-to-maybe-use)
 * [Learning and using version control](https://github.com/ropensci/rOpenSci/wiki/Learning-version-control)
+* [Naming R packages](https://github.com/ropensci/rOpenSci/wiki/Naming-R-packages)
