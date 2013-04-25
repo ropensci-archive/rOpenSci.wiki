@@ -81,11 +81,13 @@ Load all available functions (internal and external) without having to source in
 ## Naming rOpenSci Packages
 Although we have been inconsistent in the past, name rOpenSci packages 
 
-* in a consistent manner,
-* in all lowercase letters, and
-* make sure that the name isn't already taken (look [here](http://cran.r-project.org/web/packages/available_packages_by_name.html))
+* in a consistent manner
+* in all lowercase letters
+* make sure that the name isn't already taken 
+    * Look [here](http://cran.r-project.org/web/packages/available_packages_by_name.html)
+    * Also, when you run check on your package, the process will ping CRAN to make sure there isn't pkg name conflict
 * github repository name should match the package name
-* Consider simply placing an r before the of the data repository, e.g. rfishbase
+* make sure that the name you choose does not make the entity that provides the data upset - e.g., they may not want you to use their name as part of the package name (e.g., Acme may not want you to name R package `acme`)
 
 
 ## Package and function layout
