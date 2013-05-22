@@ -1,3 +1,6 @@
+* ChemSpider API
+    * [docs here](http://www.chemspider.com/AboutServices.aspx?)
+
 * [Geolocation API](http://ip-api.com/docs/home)
     * Could get location information if we pull down IP addresses for some reason. 
 
