@@ -100,9 +100,14 @@ Although we have been inconsistent in the past, name rOpenSci packages
           |_inst
           |_man
           |_man-roxygen
+            |_man.r # template for roxygen documentation
           |_R
+            |_fxn.r
           |_tests
+            |_testthat
+            |_test-all.r
           |_vignettes
+            |_vignette.Rmd
 ```
 
 All packages must meet the standard R package layout with a valid DESCRIPTION file and R functions in R/, etc, as specified by the ["Writing Extensions" Manual](http://cran.r-project.org/doc/manuals/R-exts.html).  In addition to these guidelines, we follow a few optional conventions and styles:
