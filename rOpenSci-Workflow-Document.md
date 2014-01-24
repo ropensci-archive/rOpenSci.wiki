@@ -25,7 +25,7 @@ Each project corresponds to a unique R package, and appears as a separate reposi
 
 ## Formatting/style/man pages
 
-* Use the formatting and style we use on our rOpenSci pkgs (indentation, etc., following Hadley Wickham’s style guide [here](https://github.com/hadley/devtools/wiki/Style)), and put documentation above the function, where each line starts with #’
+* Use the formatting and style we use on our rOpenSci pkgs (indentation, etc., following Hadley Wickham’s style guide [here](https://github.com/hadley/devtools/wiki/Style)), and put documentation above the function, where each line starts with `#’`
 * When a function is complete enough to add documentation pages (aka, man pages) use the pkg roxygen2 to create man documents, as follows (this will create man pages in the /man directory within your repo folder on your machine using those comments you created on the top of each function file}):
 
 ```r
@@ -51,9 +51,9 @@ myfunc <- function(value){
 ```
 
 #### A few notes
- * Internal functions (not called by users of the packages) should omit the export command.  Instead, add @keywords internal
+ * Internal functions (not called by users of the packages) should omit the export command.  Instead, add `@keywords internal`
  * Examples requiring internet connectivity should be wrapped in \dontrun{ }, to ensure that the package can compile and install on unconnected platforms.  
- * This is a minimal example of documenting during the development phase.  See our [roxygen documentation](https://github.com/ropensci/rOpenSci/wiki/Documenting-with-Roxygen) guide for instructions on writing out full documentation for functions and packages.  
+ * This is a minimal example of documenting during the development phase.  See Hadley's roxygen documentation for instructions on writing out full documentation for [functions](http://adv-r.had.co.nz/Documenting-functions.html) and [packages](http://adv-r.had.co.nz/Documenting-packages.html).  
 
 ## Using devtools
 Install the devtools package, `install.packages("devtools")` to have access to some very useful development functions.  
