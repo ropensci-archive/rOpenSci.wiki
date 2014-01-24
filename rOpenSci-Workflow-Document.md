@@ -29,9 +29,9 @@ Each project corresponds to a unique R package, and appears as a separate reposi
 * When a function is complete enough to add documentation pages (aka, man pages) use the pkg roxygen2 to create man documents, as follows (this will create man pages in the /man directory within your repo folder on your machine using those comments you created on the top of each function file}):
 
 ```r
-install.packages("roxygen2")
-require(roxygen2)
-roxygenize("/path/to/repo/on/your/machine") 
+install.packages("devtools")
+require(devtools)
+document("/path/to/repo/on/your/machine") 
 ```
 
 * When starting a package/repo, write functions from the start with roxygen documentation style.  This will make code development much easier in the short and long run. Here is an example
@@ -92,6 +92,19 @@ Although we have been inconsistent in the past, name rOpenSci packages
 
 ## Package and function layout
 
+```
+|
+|_pkgname_
+          |
+          |_data
+          |_inst
+          |_man
+          |_man-roxygen
+          |_R
+          |_tests
+          |_vignettes
+```
+
 All packages must meet the standard R package layout with a valid DESCRIPTION file and R functions in R/, etc, as specified by the ["Writing Extensions" Manual](http://cran.r-project.org/doc/manuals/R-exts.html).  In addition to these guidelines, we follow a few optional conventions and styles:
 
 * **One-file/one function rule** Any user-level function (functions exported to the NAMESPACE) should appear in its own file in `R/` directory and the filename should match the function name.  
@@ -100,9 +113,18 @@ All packages must meet the standard R package layout with a valid DESCRIPTION fi
 * All functions (or at least generic-named functions) should be prefixed with a two-letter abbreviation indicating the package name to prevent namespace collisions.  
 
 #### Examples and tutorials
-* `inst/doc` should be used for formal documentation (manuscripts, vignettes, major tutorials).  All of these should be written in `.Rmd` format.  
-* `inst/examples` should be used for all other examples, in typically in `Rmd` format as well.
-* `inst/tests` should be used for actual `test_that` `.R` files, which can be called from a single script in the root `tests/` directory.  
+* `inst/doc` should be used for formal documentation (manuscripts, etc.), except for vignettes.  All of these should be written in `.Rmd` format.  
+* `inst/examples` should be used for standalone demos used with the `demo()` function, in typically in `Rmd` format as well. Of course, examples should be included with most functions in the file with that function.
+* `vignettes/` directory should include vignettes written in `.Rmd` format.
 
+#### Testing
+
+* The `tests/` directory in the root of your package should include a `test-all.R` file, and a directory 'testthat' with actual `test-fxn_name.R` files. The `test-all.R` file should include 
+
+```coffee
+library(testthat)
+test_package("taxize") # replace with name of your package
+```
 
 ## Error handling
+
