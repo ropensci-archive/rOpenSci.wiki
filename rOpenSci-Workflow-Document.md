@@ -120,7 +120,7 @@ All packages must meet the standard R package layout with a valid DESCRIPTION fi
 * `inst/examples` should be used for standalone demos used with the `demo()` function, in typically in `Rmd` format as well. Of course, examples should be included with most functions in the file with that function.
 * `vignettes/` directory should include vignettes written in `.Rmd` format.
 
-#### Testing
+## Testing
 
 * The `tests/` directory in the root of your package should include a `test-all.R` file, and a directory 'testthat' with actual `test-fxn_name.R` files. The `test-all.R` file should include 
 
