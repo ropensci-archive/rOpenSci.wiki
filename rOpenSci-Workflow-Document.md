@@ -28,8 +28,9 @@ Each project corresponds to a unique R package, and appears as a separate reposi
 
 ```r
 install.packages("devtools")
-require(devtools)
-document("/path/to/repo/on/your/machine") 
+library(devtools)
+setwd("root of package")
+document(".") 
 ```
 
 * When starting a package/repo, write functions from the start with roxygen documentation style.  This will make code development much easier in the short and long run. Here is an example
@@ -57,12 +58,14 @@ myfunc <- function(value){
 Install the devtools package, `install.packages("devtools")` to have access to some very useful development functions.  
 * Generate documentation files from the inline roxygen documentation using 
 ```r
-document("/path/to/package/source")
+setwd("root of package")
+document(".") 
 ```
 * Run standard checks on the R package, including testing the code listed in the @examples documentation, with the check function.  (This will also generate the documentation above.  
 
 ```r
-check("/path/to/package/source")
+setwd("root of package")
+check() 
 ```
 
 Load all available functions (internal and external) without having to source individual R files using `load_all`, install a packages with `install` and submit a finished or updated package to CRAN with `release`.  More information about the `devtools` package & on good development practices is available in [its wiki](https://github.com/hadley/devtools/wiki).  
