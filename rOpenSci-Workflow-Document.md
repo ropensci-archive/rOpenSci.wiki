@@ -131,5 +131,9 @@ library(testthat)
 test_package("taxize") # replace with name of your package
 ```
 
+See Hadley's [Advanced R book section on testing](http://adv-r.had.co.nz/Testing.html) for more information.
+
+
 ## Error handling
 
+Try to give informative error messages. fill in more info here...
