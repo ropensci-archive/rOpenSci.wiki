@@ -12,15 +12,7 @@ taxize |	ITIS | No | Search web taxonomy sites and download data
 taxize |	Phylomatic | No | Search web taxonomy sites and download data
 taxize |	uBio | Yes | Search web taxonomy sites and download data
 taxize |	Tropicos | Yes | Search web taxonomy sites and download data
-raltmet |	CitedIn | No | Interface to many altmetrics data services.
-raltmet	| TotalImpact | No | Interface to many altmetrics data services.
-raltmet	| Altmetric.com | No | Interface to many altmetrics data services.
-raltmet	| GitHub | No | Interface to many altmetrics data services.
-raltmet	| Bit.ly | Yes | Interface to many altmetrics data services.
-raltmet	| GooglePlus | Yes | Interface to many altmetrics data services.
-raltmet	| Digg	| No | Interface to many altmetrics data services.
-raltmet	| Stackexchange	| No |	Interface to many altmetrics data services.
-citeulike | 	Citeulike |	No	| R interface to CiteULike. 
+rAltmetric	| Altmetric.com | Yes | Interface to many altmetrics data services.
 rbhl	| BHL | yes | R interface to the Biodiversity Heritage Library (BHL) API
 rbold	| BOLD Systems | No | Interface to the Bold Systems barcode website
 rdatacite |  DataCite | No | Wrapper to DataCite metadata
