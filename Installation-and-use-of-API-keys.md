@@ -1,5 +1,10 @@
 rOpenSci is a collaborative effort to develop R-based tools for facilitating Open Science. Learn more and follow us on twitter and Google for updates. 
 
+Table of contents
+
+* [API Keys][#api-keys]
+* [Installing packages][#installing]
+
 ### API Keys
 
 #### Q: Do all rOpenSci packages require an API key to use?
