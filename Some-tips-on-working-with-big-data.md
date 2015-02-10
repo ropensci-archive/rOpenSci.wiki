@@ -8,6 +8,7 @@ The tidy data concept is very powerful. See Hadley's packages [tidyr](https://gi
 
 ### SQL
 
-# Useful packages
- * [`data.table`](http://cran.r-project.org/web/packages/data.table/index.html)
- * [`dplyr`](https://github.com/hadley/dplyr)
+#### Useful packages
+
+* [`data.table`](http://cran.r-project.org/web/packages/data.table/index.html)
+* [`dplyr`](https://github.com/hadley/dplyr)
