@@ -1,12 +1,1 @@
-## NCBI
- * RNCBIAxis2Libs
- * RNCBIEUtilsLibs, 
- * NCBI2R, 
- * RNCBI
-
-## Climate data
-RNCEP
-
-## Literature
-[OAIHarvester](http://cran.r-project.org/web/packages/OAIHarvester/index.html)
-
+We maintain what's essentially a listicle on packages that interface with data on the web. This list is growing super rapidly.  Find it at the [WebTechnologies Task View](https://github.com/ropensci/webservices) - or [on CRAN](http://cran.r-project.org/web/views/WebTechnologies.html).
