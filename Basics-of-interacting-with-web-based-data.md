@@ -2,8 +2,6 @@
 
 Most of the core functionality in the web interface of ropensci packages is provided by the packages `httr` or `RCurl`, and `XML` or `jsonlite`.
 
-## Packages providing common tools for ropensci
-
 ### httr 
 
 [httr](https://github.com/hadley/httr) is the best package for performing curl/http requests.  
