@@ -12,9 +12,7 @@ Several data repositories provide content in JSON instead of XML.
 
 
 ## Packages providing common tools for ropensci
-### ropensciToolkit
-Provides (will provide) functions commonly used by all ropensci projects.  
+
 ### httr 
 [httr](https://github.com/hadley/httr) is a new package by Hadley Wickam, provides a nice API for common RCurl/XML requests.  
-### ropensci, the one to rule them all
 
