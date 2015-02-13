@@ -23,6 +23,7 @@ Then:
     * Make sure the package passes `R CMD CHECK` on your machine without errors/warnings
 * Push up to your account
 * Submit a pull request to home base at `ropensci/<package name>`
+* Once you submit your pull request, one of the rOpenSci leadership team will review the pull request, and either merge it right away, or ask for clarification and/or additional changes. If additional changes, you can commit those on top of the pull request you made to modify it. As part of the review we'll be looking to see if continuous integration tests pass, for especially Travis-CI, and we'll look at Appveyor builds as well for Windows. 
 
 ## Documentation contributions
 
