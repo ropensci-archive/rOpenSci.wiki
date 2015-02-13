@@ -19,3 +19,7 @@ Then:
 * Make your changes (we prefer if you make changes on a new branch)
 * Push up to your account
 * Submit a pull request to home base at `ropensci/<package name>`
+
+## Documentation contributions
+
+Documentation contributions are surely much needed in every project as each could surely use better instructions. If you are editing any files in the repo, follow the above instructions for pull requests to add contributions. However, if you are editing the wiki, then you can just edit the wiki and no need to do git, pull requests, etc. 
